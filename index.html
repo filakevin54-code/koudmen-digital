@@ -182,7 +182,13 @@ section#offres.s .in{padding-block:44px}
 .tf p{margin:2px 0 0;font-size:13px;color:var(--muted);font-weight:600;letter-spacing:.02em}
 .tf-l{right:calc(100% + 26px)}
 .tf-r{left:calc(100% + 26px)}
-.tf-r svg{transform:scaleX(-1)}
+.tf{--tff:#fff;--tfs:#0e3b33}
+.tf .ln *{fill:var(--tff);stroke:var(--tfs);stroke-width:2.6;stroke-linejoin:round;stroke-linecap:round}
+.tf .off *{fill:none;stroke:#e2553c;stroke-width:2.6;stroke-linejoin:round;stroke-linecap:round;opacity:.9}
+.tf .ln .dt{fill:none;stroke-width:2}.tf .off .dt{stroke-width:2}
+.tf .tx{font:800 15px/1 system-ui,sans-serif;fill:#e2553c}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .tf{--tff:#161f1c;--tfs:#e9efec}}
+:root[data-theme="dark"] .tf{--tff:#161f1c;--tfs:#e9efec}
 .tf-bub{display:inline-block;margin-bottom:8px;background:var(--surface,#fff);border:1px solid var(--line);border-radius:14px;padding:7px 12px;font-size:13px;font-weight:700;color:#2f8a4d;box-shadow:0 8px 18px -10px rgba(0,0,0,.35);white-space:nowrap}
 .tf-r .tf-bub{color:#b7801a}
 @media (prefers-reduced-motion:no-preference){.tf-bub{animation:tfb 3.2s ease-in-out infinite}.tf-r .tf-bub{animation-delay:1.6s}}
@@ -266,46 +272,94 @@ footer .in{padding-block:24px;color:var(--muted);font-size:14px;display:flex;jus
   <h2>Réponses aux avis Google&nbsp;: une seule formule</h2>
   <p class="sub">Répondre à chaque avis montre à vos futurs clients que vous êtes à l'écoute. Je m'en occupe pour vous, vous gardez le dernier mot.</p>
   <div class="plans" style="grid-template-columns:minmax(0,1fr);max-width:460px">
-    <div class="tf tf-l" aria-hidden="true"><div class="tf-bub">✓ Réponse publiée</div><svg viewBox="0 0 200 330" aria-hidden="true">
-  <defs><linearGradient id="skr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9a6644"/><stop offset="1" stop-color="#6e452c"/></linearGradient></defs>
-  <ellipse cx="96" cy="318" rx="62" ry="9" fill="rgba(0,0,0,.12)"/>
-  <rect x="70" y="210" width="22" height="104" rx="11" fill="#2c4540"/>
-  <rect x="98" y="210" width="22" height="104" rx="11" fill="#38564f"/>
-  <path d="M58 128c0-22 16-36 38-36s38 14 38 36l6 96H52z" fill="#0e3b33"/>
-  <path d="M72 132h48l4 92H68z" fill="#f6f4ef"/><path d="M72 132c6 10 42 10 48 0" stroke="#f2b632" stroke-width="5" fill="none"/><rect x="84" y="170" width="24" height="16" rx="3" fill="#e9e3d4"/>
-  <path d="M60 136c-14 26-16 52-8 74" stroke="#0e3b33" stroke-width="18" fill="none" stroke-linecap="round"/>
-  <circle cx="52" cy="212" r="9" fill="url(#skr)"/>
-  <path d="M128 132c18 6 30-6 40-30" stroke="#0e3b33" stroke-width="18" fill="none" stroke-linecap="round"/>
-  <circle cx="168" cy="98" r="9" fill="url(#skr)"/>
-  <rect x="160" y="62" width="22" height="38" rx="5" fill="#14201d" transform="rotate(18 171 81)"/>
-  <rect x="163" y="66" width="16" height="28" rx="3" fill="#7ee0b0" transform="rotate(18 171 81)"/>
-  <rect x="86" y="80" width="20" height="18" rx="6" fill="url(#skr)"/>
-  <circle cx="97" cy="58" r="27" fill="url(#skr)"/>
-  <path d="M121 56c4 2 6 5 4 8l-5 1" fill="url(#skr)"/>
-  <path d="M106 70c5 4 11 3 14-1" stroke="#3b2416" stroke-width="2.6" fill="none" stroke-linecap="round"/>
-  <path d="M108 52c2-2 5-2 7 0" stroke="#3b2416" stroke-width="2.6" fill="none" stroke-linecap="round"/>
-  <path d="M70 52c-2-22 16-34 34-30 14 3 22 12 20 22-10-6-22-6-30-2-6 3-14 6-24 10z" fill="#4a2e1f"/><path d="M66 40c2-8 10-12 18-10" stroke="#c8412b" stroke-width="8" stroke-linecap="round"/>
-</svg><p>Restaurant</p></div>
-    <div class="tf tf-r" aria-hidden="true"><div class="tf-bub">★★★★★ Nouvel avis</div><svg viewBox="0 0 200 330" aria-hidden="true">
-  <defs><linearGradient id="skg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9a6644"/><stop offset="1" stop-color="#6e452c"/></linearGradient></defs>
-  <ellipse cx="96" cy="318" rx="62" ry="9" fill="rgba(0,0,0,.12)"/>
-  <rect x="70" y="210" width="22" height="104" rx="11" fill="#2c4540"/>
-  <rect x="98" y="210" width="22" height="104" rx="11" fill="#38564f"/>
-  <path d="M58 128c0-22 16-36 38-36s38 14 38 36l6 96H52z" fill="#2f8a4d"/>
-  <path d="M70 140l10 10 6-8 10 12 8-10 10 10 10-8" stroke="#f2b632" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M66 180l12 10 8-10 10 12 10-10 12 10" stroke="#c8412b" stroke-width="5" fill="none" stroke-linecap="round" opacity=".9"/>
-  <path d="M60 136c-14 26-16 52-8 74" stroke="#2f8a4d" stroke-width="18" fill="none" stroke-linecap="round"/>
-  <circle cx="52" cy="212" r="9" fill="url(#skg)"/>
-  <path d="M128 132c18 6 30-6 40-30" stroke="#2f8a4d" stroke-width="18" fill="none" stroke-linecap="round"/>
-  <circle cx="168" cy="98" r="9" fill="url(#skg)"/>
-  <rect x="160" y="62" width="22" height="38" rx="5" fill="#14201d" transform="rotate(18 171 81)"/>
-  <rect x="163" y="66" width="16" height="28" rx="3" fill="#7ee0b0" transform="rotate(18 171 81)"/>
-  <rect x="86" y="80" width="20" height="18" rx="6" fill="url(#skg)"/>
-  <circle cx="97" cy="58" r="27" fill="url(#skg)"/>
-  <path d="M121 56c4 2 6 5 4 8l-5 1" fill="url(#skg)"/>
-  <path d="M106 70c5 4 11 3 14-1" stroke="#3b2416" stroke-width="2.6" fill="none" stroke-linecap="round"/>
-  <path d="M108 52c2-2 5-2 7 0" stroke="#3b2416" stroke-width="2.6" fill="none" stroke-linecap="round"/>
-  <ellipse cx="96" cy="36" rx="46" ry="9" fill="#d9a441"/><path d="M72 36c0-18 10-26 24-26s24 8 24 26z" fill="#e8b956"/><path d="M72 30h48" stroke="#c8412b" stroke-width="5"/>
-</svg><p>Gîte</p></div>
+    <div class="tf tf-l" aria-hidden="true"><div class="tf-bub">✓ Réponse publiée</div><svg viewBox="0 0 200 320" aria-hidden="true"><g class="off" transform="translate(3.5 2.5)"><g>
+<path d="M72 210 L66 298 L92 298 L97 226 L102 298 L128 298 L121 210 Z"/>
+<path d="M72 250 L94 250 M102 262 L126 262" class="dt"/>
+<path d="M60 298 h34 q7 0 7 9 v4 h-45 q-2-13 4-13z"/><path d="M100 298 h32 q7 0 7 9 v4 h-43 q-2-13 4-13z"/>
+<path d="M58 309 h42 M98 309 h40" class="dt"/>
+<path d="M62 122 C44 140 40 178 48 206 L60 204 C56 180 60 152 70 136 Z"/>
+<circle cx="54" cy="210" r="8"/>
+<path d="M64 120 Q96 104 128 120 L134 214 L58 214 Z"/>
+<path d="M72 140 L120 140 L126 224 L66 224 Z"/>
+<path d="M72 140 Q96 152 120 140" class="dt"/><rect x="86" y="178" width="20" height="14" rx="3"/>
+<path d="M124 122 C146 124 158 112 165 94 L176 100 C168 124 150 142 126 142 Z"/>
+<circle cx="171" cy="93" r="8"/>
+<rect x="161" y="56" width="22" height="38" rx="5" transform="rotate(18 172 75)"/>
+<path d="M166 64 l12 4 M165 70 l12 4" class="dt" transform="rotate(0)"/>
+<rect x="88" y="82" width="18" height="24" rx="6"/>
+<circle cx="97" cy="58" r="26"/>
+<circle cx="78" cy="66" r="4"/>
+<path d="M103 54 q3-3 6 0 M114 54 q3-3 6 0" class="dt"/>
+<path d="M105 68 q8 7 16 0" class="dt"/><path d="M121 60 q4 3 1 6" class="dt"/>
+<path d="M70 50 Q66 20 98 20 Q128 20 124 46 Q110 34 96 36 Q82 38 70 50 Z"/>
+<ellipse cx="100" cy="18" rx="13" ry="8"/>
+<path d="M80 28 L84 42 M92 22 L95 37 M104 21 L106 35 M114 24 L115 38 M74 38 Q98 26 122 34" class="dt"/>
+<path d="M78 236 q8 4 14 0" class="dt"/>
+</g></g><g class="ln"><g>
+<path d="M72 210 L66 298 L92 298 L97 226 L102 298 L128 298 L121 210 Z"/>
+<path d="M72 250 L94 250 M102 262 L126 262" class="dt"/>
+<path d="M60 298 h34 q7 0 7 9 v4 h-45 q-2-13 4-13z"/><path d="M100 298 h32 q7 0 7 9 v4 h-43 q-2-13 4-13z"/>
+<path d="M58 309 h42 M98 309 h40" class="dt"/>
+<path d="M62 122 C44 140 40 178 48 206 L60 204 C56 180 60 152 70 136 Z"/>
+<circle cx="54" cy="210" r="8"/>
+<path d="M64 120 Q96 104 128 120 L134 214 L58 214 Z"/>
+<path d="M72 140 L120 140 L126 224 L66 224 Z"/>
+<path d="M72 140 Q96 152 120 140" class="dt"/><rect x="86" y="178" width="20" height="14" rx="3"/>
+<path d="M124 122 C146 124 158 112 165 94 L176 100 C168 124 150 142 126 142 Z"/>
+<circle cx="171" cy="93" r="8"/>
+<rect x="161" y="56" width="22" height="38" rx="5" transform="rotate(18 172 75)"/>
+<path d="M166 64 l12 4 M165 70 l12 4" class="dt" transform="rotate(0)"/>
+<rect x="88" y="82" width="18" height="24" rx="6"/>
+<circle cx="97" cy="58" r="26"/>
+<circle cx="78" cy="66" r="4"/>
+<path d="M103 54 q3-3 6 0 M114 54 q3-3 6 0" class="dt"/>
+<path d="M105 68 q8 7 16 0" class="dt"/><path d="M121 60 q4 3 1 6" class="dt"/>
+<path d="M70 50 Q66 20 98 20 Q128 20 124 46 Q110 34 96 36 Q82 38 70 50 Z"/>
+<ellipse cx="100" cy="18" rx="13" ry="8"/>
+<path d="M80 28 L84 42 M92 22 L95 37 M104 21 L106 35 M114 24 L115 38 M74 38 Q98 26 122 34" class="dt"/>
+<path d="M78 236 q8 4 14 0" class="dt"/>
+</g></g></svg><p>Restaurant</p></div>
+    <div class="tf tf-r" aria-hidden="true"><div class="tf-bub">★★★★★ Nouvel avis</div><svg viewBox="0 0 200 320" aria-hidden="true"><g class="off" transform="translate(3.5 2.5)"><g transform="translate(200,0) scale(-1,1)">
+<path d="M70 250 L74 296 L88 296 L90 250 Z"/><path d="M104 250 L106 296 L120 296 L124 250 Z"/>
+<path d="M74 284 h14 M74 290 h14 M106 284 h14 M106 290 h14" class="dt"/>
+<path d="M62 296 h30 q7 0 7 9 v4 h-41 q-2-13 4-13z"/><path d="M100 296 h30 q7 0 7 9 v4 h-41 q-2-13 4-13z"/>
+<path d="M66 200 L62 252 L94 252 L98 216 L102 252 L130 252 L126 200 Z"/>
+<path d="M60 122 C46 146 44 170 50 196 L62 194 C58 172 62 150 70 136 Z"/>
+<circle cx="56" cy="200" r="8"/>
+<path d="M60 118 Q96 102 132 118 L138 206 L56 206 Z"/>
+<path d="M64 128 L58 150 M128 128 L134 150" class="dt"/>
+<path d="M124 120 C146 124 158 112 165 94 L176 100 C168 124 150 142 126 142 Z"/>
+<circle cx="171" cy="93" r="8"/>
+<rect x="161" y="56" width="22" height="38" rx="5" transform="rotate(18 172 75)"/>
+<rect x="88" y="80" width="18" height="24" rx="6"/>
+<circle cx="97" cy="58" r="26"/>
+<path d="M76 62 Q78 88 97 90 Q118 88 121 60 Q110 72 97 72 Q84 72 76 62 Z"/>
+<path d="M103 54 q3-3 6 0 M114 54 q3-3 6 0" class="dt"/>
+<path d="M104 77 q8 5 15 0" class="dt"/>
+<ellipse cx="97" cy="38" rx="42" ry="8"/>
+<path d="M73 38 Q74 14 97 14 Q120 14 121 38 Z"/>
+<path d="M75 30 Q97 24 119 30" class="dt"/>
+</g></g><g class="ln"><g transform="translate(200,0) scale(-1,1)">
+<path d="M70 250 L74 296 L88 296 L90 250 Z"/><path d="M104 250 L106 296 L120 296 L124 250 Z"/>
+<path d="M74 284 h14 M74 290 h14 M106 284 h14 M106 290 h14" class="dt"/>
+<path d="M62 296 h30 q7 0 7 9 v4 h-41 q-2-13 4-13z"/><path d="M100 296 h30 q7 0 7 9 v4 h-41 q-2-13 4-13z"/>
+<path d="M66 200 L62 252 L94 252 L98 216 L102 252 L130 252 L126 200 Z"/>
+<path d="M60 122 C46 146 44 170 50 196 L62 194 C58 172 62 150 70 136 Z"/>
+<circle cx="56" cy="200" r="8"/>
+<path d="M60 118 Q96 102 132 118 L138 206 L56 206 Z"/>
+<path d="M64 128 L58 150 M128 128 L134 150" class="dt"/>
+<path d="M124 120 C146 124 158 112 165 94 L176 100 C168 124 150 142 126 142 Z"/>
+<circle cx="171" cy="93" r="8"/>
+<rect x="161" y="56" width="22" height="38" rx="5" transform="rotate(18 172 75)"/>
+<rect x="88" y="80" width="18" height="24" rx="6"/>
+<circle cx="97" cy="58" r="26"/>
+<path d="M76 62 Q78 88 97 90 Q118 88 121 60 Q110 72 97 72 Q84 72 76 62 Z"/>
+<path d="M103 54 q3-3 6 0 M114 54 q3-3 6 0" class="dt"/>
+<path d="M104 77 q8 5 15 0" class="dt"/>
+<ellipse cx="97" cy="38" rx="42" ry="8"/>
+<path d="M73 38 Q74 14 97 14 Q120 14 121 38 Z"/>
+<path d="M75 30 Q97 24 119 30" class="dt"/>
+</g></g><text x="103" y="166" text-anchor="middle" class="tx">5★</text></svg><p>Gîte</p></div>
     <article class="plan hl">
       <span class="tag">1er mois offert</span>
       <h3>Je m'occupe de vos avis</h3>

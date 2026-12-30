@@ -9,14 +9,14 @@
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<meta name="theme-color" content="#0e3b33">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Archivo:wght@400;500;600&display=swap">
+<meta name="theme-color" content="#0b2f29">
+<link rel="stylesheet" href="../charte/charte.css">
 <style>
 :root{
-  --bg:#f6f4ef; --surface:#ffffff; --ink:#14201d; --muted:#55625e; --line:#dcd8cc; --deep:#0e3b33; --deep-ink:#eef5f1;
+  --bg:#f3ecdc; --surface:#fffdf7; --ink:#14201d; --muted:#5d625a; --line:#e2d7bf; --deep:#0b2f29; --deep-ink:#eef5f1;
   --display:"Unbounded","Segoe UI",system-ui,sans-serif; --body:"Archivo","Segoe UI",system-ui,sans-serif;
 }
-@media (prefers-color-scheme: dark){:root{--bg:#0f1513;--surface:#161f1c;--ink:#e9efec;--muted:#9aa8a3;--line:#2a3633;--deep:#0a2a24;color-scheme:dark}}
+@media (prefers-color-scheme: dark){:root{--bg:#0c1614;--surface:#161f1c;--ink:#e9efec;--muted:#9aa8a3;--line:#2a3633;--deep:#0b2f29;color-scheme:dark}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6}
 header{background:var(--deep);color:var(--deep-ink)}
@@ -34,10 +34,12 @@ li{margin:4px 0}
 a{color:inherit}
 footer{border-top:1px solid var(--line)}
 footer .in{padding-block:24px;color:var(--muted);font-size:14px}
+.logo-k{white-space:nowrap}@media(max-width:480px){.logo-k{font-size:15px!important}}.logo-k::before{content:"";display:inline-block;width:1.7em;height:1.7em;vertical-align:-.5em;margin-right:.5em;border-radius:50%;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Ccircle cx='60' cy='60' r='60' fill='%23f3ecdc'/%3E%3Cpath d='M32 81A32 32 0 0 1 76 30' fill='none' stroke='%23f2b632' stroke-width='12' stroke-linecap='round'/%3E%3Cpath d='M88 39A32 32 0 0 1 44 90' fill='none' stroke='%230b2f29' stroke-width='12' stroke-linecap='round'/%3E%3Ccircle cx='60' cy='60' r='8' fill='%23a82a19'/%3E%3C/svg%3E") center/contain}
+.box{border-radius:16px}
 </style>
 </head>
 <body>
-<header><div class="in"><a href="../">Koudmen Digital</a></div></header>
+<header><div class="in"><a class="logo-k" href="../">Koudmen Digital</a></div></header>
 <main>
 <h1>Politique de confidentialité</h1>
 <p class="maj">Mise à jour : 8 novembre 2026</p>

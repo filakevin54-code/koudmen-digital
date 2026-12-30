@@ -7,24 +7,23 @@
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<meta name="theme-color" content="#0F1513">
+<meta name="theme-color" content="#082520">
 <meta property="og:title" content="Koudmen Digital">
 <meta property="og:description" content="Les réponses aux avis Google des restaurants de Martinique.">
 <meta property="og:url" content="https://koudmen-digital.fr/vitrine/">
 <title>Koudmen Digital · Vitrine</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Archivo:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../charte/charte.css">
 <style>
 /* Layout : scène WebGL fixe (le koudmen : des lumières rouges, jaunes, vertes qui accourent bâtir une case créole) derrière une page qui défile ; héros épuré ; manifeste, galerie horizontale épinglée, méthode, appel final. Univers sombre assumé. */
 :root{
   color-scheme:dark;
-  --night:#0F1513; --deep:#0A2A24; --line:#2A3633;
-  --ink:#E9EFEC; --muted:#9AA8A3; --dim:#3A4A45;
-  --sunset:#E0634C; --madras:#F5C24F; --lagoon:#4FB36E;
+  --night:#082520; --deep:#0b2f29; --line:#22483f;
+  --ink:#f6f2e7; --muted:#b5c7bf; --dim:#3d5c53;
+  --sunset:#E0634C; --madras:#f2b632; --lagoon:#4FB36E;
   --f-display:"Unbounded",ui-sans-serif,system-ui,sans-serif;
   --f-body:"Archivo",ui-sans-serif,system-ui,sans-serif;
-  --f-mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  --f-mono:"Archivo",system-ui,sans-serif;
   --gutter-l:max(16px,env(safe-area-inset-left,0px));
   --gutter-r:max(16px,env(safe-area-inset-right,0px));
 }
@@ -39,7 +38,7 @@ p{margin:0}
 
 /* ---------- scène ---------- */
 #scene{position:fixed;inset:0;width:100%;height:100%;display:block;z-index:0;
-  background:radial-gradient(60% 60% at 70% 45%,#123b33 0%,#0F1513 70%)}
+  background:radial-gradient(60% 60% at 70% 45%,#123b33 0%,#082520 70%)}
 .wrap{position:relative;z-index:1}
 .pin-spacer{background:var(--night)}
 
@@ -66,7 +65,7 @@ p{margin:0}
 .band{background:var(--night);position:relative}
 .inner{max-width:1180px;margin:0 auto;padding-left:var(--gutter-l);padding-right:var(--gutter-r)}
 .eyebrow{font-family:var(--f-mono);font-size:12.5px;color:var(--madras);letter-spacing:.04em}
-.fade-top{height:140px;background:linear-gradient(180deg,rgba(15,21,19,0),var(--night));margin-top:-140px;position:relative;z-index:1;pointer-events:none}
+.fade-top{height:140px;background:linear-gradient(180deg,rgba(8,37,32,0),var(--night));margin-top:-140px;position:relative;z-index:1;pointer-events:none}
 
 /* manifeste mot à mot */
 .creed{padding-block:72px 96px}
@@ -141,6 +140,9 @@ footer .inner{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap
   .marquee .track,.scroll-cue i{animation:none}
   .rail{overflow-x:auto}
 }
+.mono,.eyebrow,.step .n,.card .tag{font-weight:600;font-size:13.5px}.card,.cta .box{border-radius:24px}.btn{border-radius:99px;padding:15px 24px}
+.ill{display:grid;place-items:center;height:168px;background:#123f36}.ill .k-ico{width:150px;height:138px}.card.end .ill{background:transparent}.card.end .body{justify-content:flex-start}
+.step{border:1px solid var(--line);border-radius:24px;overflow:hidden;padding:0 0 22px;background:var(--deep)}.step>*:not(.ill){margin-inline:22px}.step .ill{margin-bottom:8px}
 </style>
 
 </head>
@@ -178,31 +180,31 @@ footer .inner{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap
       <p>Une seule chose, bien faite : répondre à vos avis Google. Vous gardez la main sur tout ce qui part.</p>
     </div>
     <div class="rail" id="rail">
-      <article class="card"><div class="stripe"></div><div class="body">
+      <article class="card"><div class="ill" aria-hidden="true"><svg class="k-ico" viewBox="-38 -36 76 70" aria-hidden="true"><circle cx="0" cy="-1" r="34" fill="#fff" opacity=".1"/><path d="M-25 -26H9a4 4 0 0 1 4 4V-9a4 4 0 0 1 -4 4H-13l-8 7v-7H-25a4 4 0 0 1 -4 -4V-22a4 4 0 0 1 4 -4Z" fill="#fff3d6" /><path d="M-23.0 -22.4L-22.2 -20.2L-19.8 -20.1L-21.6 -18.6L-21.0 -16.2L-23.0 -17.6L-25.0 -16.2L-24.4 -18.6L-26.2 -20.1L-23.8 -20.2Z" fill="#f2b632" /><path d="M-15.5 -22.4L-14.7 -20.2L-12.3 -20.1L-14.1 -18.6L-13.5 -16.2L-15.5 -17.6L-17.5 -16.2L-16.9 -18.6L-18.7 -20.1L-16.3 -20.2Z" fill="#f2b632" /><path d="M-8.0 -22.4L-7.2 -20.2L-4.8 -20.1L-6.6 -18.6L-6.0 -16.2L-8.0 -17.6L-10.0 -16.2L-9.4 -18.6L-11.2 -20.1L-8.8 -20.2Z" fill="#f2b632" /><path d="M-0.5 -22.4L0.3 -20.2L2.7 -20.1L0.9 -18.6L1.5 -16.2L-0.5 -17.6L-2.5 -16.2L-1.9 -18.6L-3.7 -20.1L-1.3 -20.2Z" fill="#f2b632" /><path d="M7.0 -22.4L7.8 -20.2L10.2 -20.1L8.4 -18.6L9.0 -16.2L7.0 -17.6L5.0 -16.2L5.6 -18.6L3.8 -20.1L6.2 -20.2Z" fill="#f2b632" /><path d="M-23 -11H2" fill="none" stroke="#a88a5c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" /><g class="k-pop"><path d="M-4 4H26a4 4 0 0 1 4 4V18a4 4 0 0 1 -4 4H22v7l-8 -7H-4a4 4 0 0 1 -4 -4V8a4 4 0 0 1 4 -4Z" fill="#d3efda" /><path d="M-2 11H18" fill="none" stroke="#2f8a4d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" /><path d="M-2 16H8" fill="none" stroke="#2f8a4d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" /></g><g transform="translate(28 4)"><g class="k-pop"><circle cx="0" cy="0" r="7" fill="#4fb36e" /><path d="M-3.15 0.35000000000000003L-0.7000000000000001 2.8000000000000003L3.5 -2.4499999999999997" fill="none" stroke="#fff3d6" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" /></g></g></svg></div><div class="body">
         <span class="tag">Avis Google</span>
         <h3>Chaque avis reçoit une réponse</h3>
         <p class="pb">Positif, moyen ou négatif : plus aucun avis ne reste sans réponse sur votre fiche, même pendant le rush.</p>
         <div class="res"><span>Ce que ça change</span><b>Les nouveaux clients voient un patron présent.</b></div>
       </div></article>
-      <article class="card"><div class="stripe"></div><div class="body">
+      <article class="card"><div class="ill" aria-hidden="true"><svg class="k-ico" viewBox="-38 -36 76 70" aria-hidden="true"><circle cx="0" cy="-1" r="34" fill="#fff" opacity=".1"/><path d="M-24 -5H20a4 4 0 0 1 4 4V15a4 4 0 0 1 -4 4H-12l-8 7v-7H-24a4 4 0 0 1 -4 -4V-1a4 4 0 0 1 4 -4Z" fill="#fff3d6" /><path d="M-21 3H16" fill="none" stroke="#a88a5c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" class="k-tra" pathLength="100"/><path d="M-21 11H5" fill="none" stroke="#a88a5c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" class="k-tra" pathLength="100" style="animation-delay:.4s"/><g class="k-bon"><path d="M-8 -9V-15C-18 -16 -16 -28 -7 -25C-4 -32 8 -32 10 -25C19 -28 21 -16 12 -15V-9Z" fill="#fff3d6" /><path d="M-8 -10H12" fill="none" stroke="#f2b632" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" /></g></svg></div><div class="body">
         <span class="tag">Dans votre ton</span>
         <h3>Pas de réponse copiée-collée</h3>
         <p class="pb">Chaque réponse reprend un détail de l'avis et se termine par votre prénom, comme si vous l'aviez écrite.</p>
         <div class="res"><span>Ce que ça change</span><b>Le client sent qu'on l'a vraiment lu.</b></div>
       </div></article>
-      <article class="card"><div class="stripe"></div><div class="body">
+      <article class="card"><div class="ill" aria-hidden="true"><svg class="k-ico" viewBox="-38 -36 76 70" aria-hidden="true"><circle cx="0" cy="-1" r="34" fill="#fff" opacity=".1"/><path d="M-24 -24H12a4 4 0 0 1 4 4V-7a4 4 0 0 1 -4 4H-12l-8 7v-7H-24a4 4 0 0 1 -4 -4V-20a4 4 0 0 1 4 -4Z" fill="#fff3d6" /><path d="M-22.0 -20.5L-21.1 -18.2L-18.7 -18.1L-20.6 -16.5L-19.9 -14.2L-22.0 -15.5L-24.1 -14.2L-23.4 -16.5L-25.3 -18.1L-22.9 -18.2Z" fill="#e0573a" /><path d="M-14.0 -20.5L-13.1 -18.2L-10.7 -18.1L-12.6 -16.5L-11.9 -14.2L-14.0 -15.5L-16.1 -14.2L-15.4 -16.5L-17.3 -18.1L-14.9 -18.2Z" fill="#dccba6" /><path d="M-6.0 -20.5L-5.1 -18.2L-2.7 -18.1L-4.6 -16.5L-3.9 -14.2L-6.0 -15.5L-8.1 -14.2L-7.4 -16.5L-9.3 -18.1L-6.9 -18.2Z" fill="#dccba6" /><path d="M2.0 -20.5L2.9 -18.2L5.3 -18.1L3.4 -16.5L4.1 -14.2L2.0 -15.5L-0.1 -14.2L0.6 -16.5L-1.3 -18.1L1.1 -18.2Z" fill="#dccba6" /><path d="M10.0 -20.5L10.9 -18.2L13.3 -18.1L11.4 -16.5L12.1 -14.2L10.0 -15.5L7.9 -14.2L8.6 -16.5L6.7 -18.1L9.1 -18.2Z" fill="#dccba6" /><path d="M-22 -9H4" fill="none" stroke="#e0573a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" /><path d="M-20 25Q-20 13 -9 13L2 14Q6 14 6 17H20Q28 12 30 15Q24 27 12 27H-20Z" fill="#e8b98a" /><rect x="-27" y="12" width="8" height="16" rx="2" fill="#f2b632" /><g class="k-bat"><path d="M9 11C-2 4 0 -5 6 -5C8 -5 9 -3.500 9 -2C9 -3.500 10 -5 12 -5C18 -5 20 4 9 11Z" fill="#e0573a" /></g></svg></div><div class="body">
         <span class="tag">Avis négatifs</span>
         <h3>Les avis 1★, pris avec soin</h3>
         <p class="pb">On reconnaît ce qui n'a pas été, sans se justifier, et on propose une deuxième chance.</p>
         <div class="res"><span>Ce que ça change</span><b>Le client mécontent peut revenir, et les autres voient que vous réagissez.</b></div>
       </div></article>
-      <article class="card"><div class="stripe"></div><div class="body">
+      <article class="card"><div class="ill" aria-hidden="true"><svg class="k-ico" viewBox="-38 -36 76 70" aria-hidden="true"><circle cx="0" cy="-1" r="34" fill="#fff" opacity=".1"/><rect x="-14" y="-25" width="28" height="50" rx="5" fill="#14201d" /><rect x="-11" y="-20" width="22" height="38" rx="2" fill="#fff3d6" /><circle cx="0" cy="21.5" r="1.6" fill="#fff3d6" /><rect x="-8" y="-15" width="16" height="11" rx="2" fill="#ecd6ab" /><rect x="-5" y="0" width="13" height="8" rx="2" fill="#d3efda" /><text x="1.500" y="6.300" font-size="6.500" font-weight="700" text-anchor="middle" fill="#1d5b34" font-family="Archivo,sans-serif">ok</text><g transform="translate(17 10)"><g class="k-pop"><circle cx="0" cy="0" r="11" fill="#4fb36e" /><path d="M-4.95 0.55L-1.1 4.4L5.5 -3.8499999999999996" fill="none" stroke="#fff3d6" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" /></g></g></svg></div><div class="body">
         <span class="tag">WhatsApp</span>
         <h3>Vous validez, c'est publié</h3>
         <p class="pb">Je vous envoie la réponse sur WhatsApp. Un « ok » et elle part, ou vous me dites quoi changer.</p>
         <div class="res"><span>Ce que ça change</span><b>Rien n'est publié sans votre accord.</b></div>
       </div></article>
-      <article class="card end"><div class="body">
+      <article class="card end"><div class="ill" aria-hidden="true"><svg class="k-ico" viewBox="-38 -36 76 70" aria-hidden="true"><circle cx="0" cy="-1" r="34" fill="#fff" opacity=".1"/><rect x="-20" y="-24" width="34" height="46" rx="4" fill="#6b4424" /><rect x="-16" y="-18" width="26" height="36" rx="2" fill="#fff3d6" /><rect x="-11" y="-28" width="16" height="8" rx="3" fill="#f2b632" /><path d="M-11.0 -13.8L-10.3 -12.0L-8.3 -11.9L-9.9 -10.6L-9.4 -8.7L-11.0 -9.8L-12.6 -8.7L-12.1 -10.6L-13.7 -11.9L-11.7 -12.0Z" fill="#f2b632" /><path d="M-5.6 -13.8L-4.9 -12.0L-2.9 -11.9L-4.5 -10.6L-4.0 -8.7L-5.6 -9.8L-7.2 -8.7L-6.7 -10.6L-8.3 -11.9L-6.3 -12.0Z" fill="#f2b632" /><path d="M-0.2 -13.8L0.5 -12.0L2.5 -11.9L0.9 -10.6L1.4 -8.7L-0.2 -9.8L-1.8 -8.7L-1.3 -10.6L-2.9 -11.9L-0.9 -12.0Z" fill="#f2b632" /><path d="M5.2 -13.8L5.9 -12.0L7.9 -11.9L6.3 -10.6L6.8 -8.7L5.2 -9.8L3.6 -8.7L4.1 -10.6L2.5 -11.9L4.5 -12.0Z" fill="#dccba6" /><path d="M10.6 -13.8L11.3 -12.0L13.3 -11.9L11.7 -10.6L12.2 -8.7L10.6 -9.8L9.0 -8.7L9.5 -10.6L7.9 -11.9L9.9 -12.0Z" fill="#dccba6" /><path d="M-12 -3H5M-12 4H2" fill="none" stroke="#a88a5c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /><g transform="translate(20 8)"><g class="k-bon"><circle cx="0" cy="0" r="11" fill="#f2b632" /><text y="3.800" font-size="10" font-weight="700" text-anchor="middle" fill="#14201d" font-family="Archivo,sans-serif">10 s</text></g></g></svg></div><div class="body">
         <span class="tag">Essai gratuit</span>
         <h3>Essayez sur un de vos avis</h3>
         <p class="pb">Collez un avis Google : la réponse est prête en 10 secondes. Gratuit, sans inscription.</p>
@@ -218,12 +220,12 @@ footer .inner{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap
 
   <section class="band method" aria-label="Méthode">
     <div class="inner">
-      <p class="eyebrow">// Comment ça marche</p>
+      <p class="eyebrow">Comment ça marche</p>
       <h2>Trois étapes, trente secondes pour vous</h2>
       <div class="steps">
-        <div class="step"><span class="n">1 · Un avis arrive</span><h3>Sur votre fiche Google</h3><p>Bon ou mauvais, vous n'avez rien à faire.</p></div>
-        <div class="step"><span class="n">2 · Je rédige</span><h3>La réponse, dans votre ton</h3><p>Avec un détail de l'avis et votre prénom. Les avis négatifs sont traités avec soin.</p></div>
-        <div class="step"><span class="n">3 · Vous validez</span><h3>Sur WhatsApp, et c'est publié</h3><p>Un « ok » suffit, ou vous demandez une correction.</p></div>
+        <div class="step"><div class="ill" aria-hidden="true"><svg class="k-ico" viewBox="-38 -36 76 70" aria-hidden="true"><circle cx="0" cy="-1" r="34" fill="#fff" opacity=".1"/><g class="k-clo2" style="transform-origin:-4px -20px"><path d="M-4 -18C-16 -18 -18 -6 -18 2C-18 9 -22 11 -23 15H15C14 11 10 9 10 2C10 -6 8 -18 -4 -18Z" fill="#f2b632" /><circle cx="-4" cy="-19" r="3" fill="#f2b632" /><path d="M-10 17a6 6 0 0 0 12 0Z" fill="#b97f12" /></g><g class="k-pop"><path d="M4 -30H30a4 4 0 0 1 4 4V-17a4 4 0 0 1 -4 4H16l-8 7v-7H4a4 4 0 0 1 -4 -4V-26a4 4 0 0 1 4 -4Z" fill="#fff3d6" /><path d="M5.0 -24.4L5.7 -22.5L7.8 -22.4L6.2 -21.1L6.7 -19.2L5.0 -20.3L3.3 -19.2L3.8 -21.1L2.2 -22.4L4.3 -22.5Z" fill="#e0573a" /><path d="M11.0 -24.4L11.7 -22.5L13.8 -22.4L12.2 -21.1L12.7 -19.2L11.0 -20.3L9.3 -19.2L9.8 -21.1L8.2 -22.4L10.3 -22.5Z" fill="#e0573a" /><path d="M17.0 -24.4L17.7 -22.5L19.8 -22.4L18.2 -21.1L18.7 -19.2L17.0 -20.3L15.3 -19.2L15.8 -21.1L14.2 -22.4L16.3 -22.5Z" fill="#dccba6" /><path d="M23.0 -24.4L23.7 -22.5L25.8 -22.4L24.2 -21.1L24.7 -19.2L23.0 -20.3L21.3 -19.2L21.8 -21.1L20.2 -22.4L22.3 -22.5Z" fill="#dccba6" /><path d="M29.0 -24.4L29.7 -22.5L31.8 -22.4L30.2 -21.1L30.7 -19.2L29.0 -20.3L27.3 -19.2L27.8 -21.1L26.2 -22.4L28.3 -22.5Z" fill="#dccba6" /></g></svg></div><span class="n">1 · Un avis arrive</span><h3>Sur votre fiche Google</h3><p>Bon ou mauvais, vous n'avez rien à faire.</p></div>
+        <div class="step"><div class="ill" aria-hidden="true"><svg class="k-ico" viewBox="-38 -36 76 70" aria-hidden="true"><circle cx="0" cy="-1" r="34" fill="#fff" opacity=".1"/><path d="M-24 -20H10a4 4 0 0 1 4 4V4a4 4 0 0 1 -4 4H-12l-8 7v-7H-24a4 4 0 0 1 -4 -4V-16a4 4 0 0 1 4 -4Z" fill="#fff3d6" /><path d="M-21 -12H7" fill="none" stroke="#a88a5c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" class="k-tra" pathLength="100"/><path d="M-21 -3H-4" fill="none" stroke="#a88a5c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" class="k-tra" pathLength="100" style="animation-delay:.4s"/><g class="k-ecr"><g transform="translate(9 5) rotate(42)"><rect x="-4" y="-26" width="8" height="30" rx="1.5" fill="#f2b632" /><rect x="-4" y="-30" width="8" height="6" rx="2" fill="#e0573a" /><path d="M-4 4H4L0 13Z" fill="#e6c48e" /><path d="M-1.5 9.5H1.5L0 13Z" fill="#14201d" /></g></g></svg></div><span class="n">2 · Je rédige</span><h3>La réponse, dans votre ton</h3><p>Avec un détail de l'avis et votre prénom. Les avis négatifs sont traités avec soin.</p></div>
+        <div class="step"><div class="ill" aria-hidden="true"><svg class="k-ico" viewBox="-38 -36 76 70" aria-hidden="true"><circle cx="0" cy="-1" r="34" fill="#fff" opacity=".1"/><rect x="-14" y="-25" width="28" height="50" rx="5" fill="#14201d" /><rect x="-11" y="-20" width="22" height="38" rx="2" fill="#fff3d6" /><circle cx="0" cy="21.5" r="1.6" fill="#fff3d6" /><rect x="-8" y="-15" width="16" height="11" rx="2" fill="#ecd6ab" /><rect x="-5" y="0" width="13" height="8" rx="2" fill="#d3efda" /><text x="1.500" y="6.300" font-size="6.500" font-weight="700" text-anchor="middle" fill="#1d5b34" font-family="Archivo,sans-serif">ok</text><g transform="translate(17 10)"><g class="k-pop"><circle cx="0" cy="0" r="11" fill="#4fb36e" /><path d="M-4.95 0.55L-1.1 4.4L5.5 -3.8499999999999996" fill="none" stroke="#fff3d6" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" /></g></g></svg></div><span class="n">3 · Vous validez</span><h3>Sur WhatsApp, et c'est publié</h3><p>Un « ok » suffit, ou vous demandez une correction.</p></div>
       </div>
     </div>
   </section>
@@ -231,7 +233,7 @@ footer .inner{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap
   <section class="band cta" aria-label="Contact">
     <div class="inner"><div class="box">
       <div style="display:flex;flex-direction:column;gap:14px">
-        <p class="eyebrow">// Gratuit, sans inscription</p>
+        <p class="eyebrow">Gratuit, sans inscription</p>
         <h2>Testez sur un de vos avis</h2>
         <p style="color:var(--muted);max-width:44ch">Collez un avis Google, la réponse est prête en 10 secondes. Ensuite, je m'en occupe : 39 € par mois, avec le 1er mois offert. Sans engagement.</p>
       </div>
@@ -245,7 +247,7 @@ footer .inner{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap
   </section>
 
   <footer class="band"><div class="inner mono">
-    <span>// Koudmen Digital · Fort-de-France, Martinique</span>
+    <span>Koudmen Digital · Fort-de-France, Martinique</span>
     <span><a href="../mentions-legales/" style="color:inherit">Mentions légales</a> · <a href="../" style="color:inherit">koudmen-digital.fr</a></span>
   </div></footer>
 </div>
@@ -284,7 +286,7 @@ try{
   if(!window.THREE)throw 0;
   const renderer=new THREE.WebGLRenderer({canvas,antialias:false,alpha:false,powerPreference:"high-performance"});
   renderer.setPixelRatio(Math.min(devicePixelRatio,mobile?1.5:1.75));
-  renderer.setClearColor(0x0F1513,1);
+  renderer.setClearColor(0x082520,1);
   const scene=new THREE.Scene();
   const camera=new THREE.PerspectiveCamera(50,1,0.1,200);
 
@@ -424,5 +426,6 @@ if(window.gsap){
 })();
 </script>
 
+<script src="../charte/vie.js" defer></script>
 </body>
 </html>

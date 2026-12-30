@@ -1,0 +1,55 @@
+/* Charte Koudmen : polices et « scènes vivantes ». Chaque image dit ce que dit le texte à côté. */
+@font-face{font-family:"Unbounded";src:url(unbounded.woff2) format("woff2");font-weight:200 900;font-display:swap}
+@font-face{font-family:"Archivo";src:url(archivo.woff2) format("woff2");font-weight:100 900;font-display:swap}
+.k-lieu{position:relative;isolation:isolate;overflow:hidden;background:#0b2f29;color:#f6f2e7}
+.k-sc{position:absolute;z-index:-1;right:-1px;top:0;bottom:0;height:100%;aspect-ratio:360/220;max-width:82%;-webkit-mask:linear-gradient(90deg,transparent 12%,rgba(0,0,0,.24) 34%,#000 56%);mask:linear-gradient(90deg,transparent 12%,rgba(0,0,0,.24) 34%,#000 56%)}
+.k-sc svg{width:100%;height:100%;display:block}
+@media(max-width:900px){.k-lieu.k-bas{padding-bottom:calc(min(61vw,440px) + 6px)!important}.k-bas>.k-sc{top:auto;left:0;height:auto;width:100%;max-width:none;-webkit-mask:linear-gradient(transparent,#000 26%);mask:linear-gradient(transparent,#000 26%)}}
+.k-ico{width:140px;height:129px;overflow:visible;display:block}
+.k-ico *,.k-sc svg *{transform-box:view-box}
+.k-pop,.k-bat,.k-bon,.k-gros,.k-loin,.k-att,.k-clo,.k-ber,.k-ico .k-pop{transform-box:fill-box!important;transform-origin:50% 60%}
+.k-tra{stroke-dasharray:100;stroke-dashoffset:0}
+.avk,.av1{opacity:1}.av0{opacity:0}
+.k-clochl{transform:translate(38px,-46px) rotate(24deg);transform-origin:50px -5px}
+.k-vol{transform:translate(170px,84px)}
+@media (prefers-reduced-motion:no-preference){
+.k-pts{animation:kPts 1.4s ease-in-out infinite alternate}@keyframes kPts{to{opacity:.2}}
+.k-att{animation:kPts 2s ease-in-out infinite alternate}
+.k-bat{animation:kBat 1.6s ease-in-out infinite}@keyframes kBat{0%,60%,100%{transform:none}20%{transform:scale(1.18)}40%{transform:scale(.96)}}
+.k-gros{animation:kGro 4s ease-in-out infinite}@keyframes kGro{0%,80%,100%{transform:none}84%,92%{transform:translateX(-2px) rotate(-2deg)}88%,96%{transform:translateX(2px) rotate(2deg)}}
+.k-aig{animation:kTo 4s linear infinite}.k-aig2{animation:kTo 30s linear infinite}@keyframes kTo{to{transform:rotate(360deg)}}
+.k-clo{animation:kClo 4s ease-in-out infinite}@keyframes kClo{0%,60%,100%{transform:none}75%{transform:translateY(-5px) rotate(-7deg)}}
+.k-loin{animation:kLoin 3.4s ease-in-out infinite alternate}@keyframes kLoin{to{transform:translateY(-6px) scale(.86);opacity:.65}}
+.vu .k-tra{animation:kTra 1.3s ease-out both .25s}@keyframes kTra{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+.k-bon{animation:kBon 2.6s ease-in-out infinite alternate}@keyframes kBon{to{transform:translateY(-4px)}}
+.k-ber,.k-ba{animation:kBa 3.4s ease-in-out infinite alternate}@keyframes kBa{from{transform:rotate(-3deg)}to{transform:rotate(4deg)}}
+.k-clo2{animation:kCl2 3.2s ease-in-out infinite}@keyframes kCl2{0%,50%,100%{transform:none}56%,70%,84%{transform:rotate(12deg)}63%,77%{transform:rotate(-12deg)}}
+.k-ecr{animation:kEcr 1.5s ease-in-out infinite alternate}@keyframes kEcr{from{transform:translate(-9px,2px)}to{transform:translate(3px,-1px)}}
+.vu .k-pop{animation:kPop .6s cubic-bezier(.2,1.6,.4,1) both .7s}@keyframes kPop{from{transform:scale(0)}}
+.k-fl{animation:kFl 2.2s ease-in-out infinite alternate}@keyframes kFl{from{transform:translateY(-2.5px)}to{transform:translateY(3px)}}
+.k-ai{animation:kAi .09s linear infinite alternate}@keyframes kAi{to{transform:scaleY(-.75)}}
+.k-v1{animation:kV 9s linear infinite}.k-v2{animation:kV 5s linear infinite}@keyframes kV{to{transform:translateX(60px)}}
+.k-ham{animation:kHam 3.6s ease-in-out infinite alternate}@keyframes kHam{from{transform:rotate(-3deg)}to{transform:rotate(3deg)}}
+.k-ho{animation:kHo 3.2s ease-in-out infinite alternate}@keyframes kHo{from{transform:translateY(-2px) rotate(-2.2deg)}to{transform:translateY(3px) rotate(2deg)}}
+.k-vo{animation:kVo 2.4s ease-in-out infinite alternate}@keyframes kVo{from{transform:skewY(-1deg) scaleX(.95)}to{transform:skewY(1.5deg) scaleX(1.05)}}
+.k-eq{animation:kEq 1.6s ease-in-out infinite alternate}@keyframes kEq{from{transform:rotate(3deg)}to{transform:rotate(-5deg)}}
+.k-fu{animation:kFu 3s ease-in-out infinite}@keyframes kFu{0%{transform:translateY(5px);opacity:0}40%{opacity:1}100%{transform:translateY(-8px);opacity:0}}
+.k-ecran{animation:kPts 1.8s ease-in-out infinite alternate}
+.k-coche{animation:kCoche 6s ease-out infinite both}@keyframes kCoche{0%{opacity:0;transform:translateY(-3px)}6%,88%{opacity:1;transform:none}100%{opacity:0}}
+.k-clochl{animation:kClh 7s cubic-bezier(.5,0,.2,1) infinite}@keyframes kClh{0%,14%,94%,100%{transform:none}28%,80%{transform:translate(38px,-46px) rotate(24deg)}}
+.k-plat{transform-box:fill-box!important;transform-origin:50% 100%;animation:kPlat 7s cubic-bezier(.2,1.4,.4,1) infinite}@keyframes kPlat{0%,17%,93%,100%{transform:scale(.55);opacity:0}30%,80%{transform:none;opacity:1}}
+.k-vol{animation:kVol 8s ease-in-out infinite}@keyframes kVol{0%{transform:translate(90px,60px);opacity:0}8%{opacity:1}30%,38%{transform:translate(206px,101px);opacity:1}40%{opacity:0;transform:translate(208px,101px)}100%{opacity:0;transform:translate(208px,101px)}}
+.k-rep{animation:kRep 8s cubic-bezier(.2,1.4,.4,1) infinite}@keyframes kRep{0%,52%,100%{transform:scale(0) translateY(14px)}62%,94%{transform:none}}
+.k-dra{animation:kDra 8s ease-in-out infinite}@keyframes kDra{0%,52%,100%{transform:rotate(80deg)}62%,94%{transform:none}}
+.k-b1,.k-b2,.k-b3,.k-b4{transform-box:fill-box!important;transform-origin:20% 100%;animation:kB 9s cubic-bezier(.2,1.4,.4,1) infinite both}.k-b2,.k-b4{transform-origin:80% 100%}@keyframes kB{0%{transform:scale(0)}6%,92%{transform:none;opacity:1}100%{opacity:0}}
+.k-b2{animation-delay:1.1s}.k-b3{animation-delay:2.300s}.k-b4{animation-delay:3.100s}
+.avk,.av1,.av0{transition:opacity .5s}.avk{transform-box:fill-box!important;transform-origin:50% 50%;transition:opacity .2s,transform .5s cubic-bezier(.2,1.7,.4,1)}
+.anime .av .av1{opacity:0}.anime .av .av0{opacity:1}.anime .av .avk{opacity:0;transform:scale(0)}.anime .av.ok .av1,.anime .av.ok .avk{opacity:1;transform:none}.anime .av.ok .av0{opacity:0}
+.k-av{opacity:0;transform:translateY(34px) scale(.95) rotate(-1.200deg)}.k-av.k-pair{transform:translateY(34px) scale(.95) rotate(1.200deg)}
+.k-en{transition:opacity .6s,transform .7s cubic-bezier(.2,1.25,.35,1)}
+.k-dort *{animation-play-state:paused!important}
+}
+.k-cv{position:fixed;inset:0;width:100vw;height:100vh;z-index:90;pointer-events:none}
+.k-tam{position:absolute;right:16px;bottom:16px;font:800 24px/1.1 "Unbounded",sans-serif;color:#c8412b;border:4px solid #c8412b;border-radius:10px;padding:4px 12px;background:#fffdf7;transform:rotate(-7deg)}
+@media (prefers-reduced-motion:no-preference){.k-tam.att{opacity:0}.k-tam.pose{animation:kTam .35s cubic-bezier(.2,1.5,.4,1) both}@keyframes kTam{from{opacity:0;transform:scale(2.600) rotate(9deg)}}}
+@media(max-width:640px){.k-tam{right:10px;bottom:-16px;font-size:21px}}
